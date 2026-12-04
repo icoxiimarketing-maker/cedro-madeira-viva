@@ -29,7 +29,7 @@ const sections = [
 
 function Cta({ children = "Solicitar orçamento" }: { children?: string }) {
   return (
-    <a href={WHATS} target="_blank" rel="noopener" className="inline-flex items-center justify-center gap-2 rounded-sm bg-whatsapp px-7 py-4 text-sm font-medium uppercase tracking-widest text-background transition hover:brightness-110">
+    <a href={WHATS} target="_blank" rel="noopener" data-gtm="whatsapp" className="js-whatsapp inline-flex items-center justify-center gap-2 rounded-sm bg-whatsapp px-7 py-4 text-sm font-medium uppercase tracking-widest text-background transition hover:brightness-110">
       {children}
     </a>
   );
@@ -63,7 +63,7 @@ function Header() {
         </nav>
 
         <div className="flex items-center gap-3">
-          <a href={WHATS} target="_blank" rel="noopener" className="hidden rounded-sm border border-primary px-5 py-2 text-xs uppercase tracking-widest text-primary transition hover:bg-primary hover:text-primary-foreground sm:inline-flex">
+          <a href={WHATS} target="_blank" rel="noopener" data-gtm="whatsapp" className="js-whatsapp hidden rounded-sm border border-primary px-5 py-2 text-xs uppercase tracking-widest text-primary transition hover:bg-primary hover:text-primary-foreground sm:inline-flex">
             WhatsApp
           </a>
           <button
@@ -88,7 +88,7 @@ function Header() {
               {label}
             </a>
           ))}
-          <a href={WHATS} target="_blank" rel="noopener" onClick={() => setOpen(false)} className="block px-6 py-4 text-sm uppercase tracking-[0.2em] text-whatsapp">
+          <a href={WHATS} target="_blank" rel="noopener" data-gtm="whatsapp" onClick={() => setOpen(false)} className="js-whatsapp block px-6 py-4 text-sm uppercase tracking-[0.2em] text-whatsapp">
             Falar no WhatsApp
           </a>
         </nav>
@@ -214,7 +214,7 @@ function Index() {
 
       <footer className="border-t border-border px-6 py-8 text-center text-xs text-muted-foreground">© {new Date().getFullYear()} Cedro Móveis Sob Medida</footer>
 
-      <a href={WHATS} target="_blank" rel="noopener" aria-label="WhatsApp" className="fixed bottom-5 right-5 z-30 flex h-14 w-14 items-center justify-center rounded-full bg-whatsapp text-background shadow-lg">
+      <a href={WHATS} target="_blank" rel="noopener" aria-label="WhatsApp" data-gtm="whatsapp" className="js-whatsapp fixed bottom-5 right-5 z-30 flex h-14 w-14 items-center justify-center rounded-full bg-whatsapp text-background shadow-lg">
         <svg viewBox="0 0 24 24" className="h-7 w-7 fill-current"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.1.1.6-.1 1.2Z"/></svg>
       </a>
     </main>
